@@ -1,235 +1,130 @@
-<p align="center">
-  <img src="assets/app_icon.png" width="120" alt="Icono de NyxVoice">
-</p>
+# NyxVoice
 
-<h1 align="center">NyxVoice</h1>
+**Quita el ruido de fondo de tu micrófono en tiempo real, y limpia tus audios y videos.**
+Gratis, sin anuncios y todo en tu PC: tu voz no se sube a internet.
 
-<p align="center">
-  <b>Elimina el ruido de fondo de tu micrófono en tiempo real, con inteligencia artificial.</b><br>
-  Gratis · Para Windows · Funciona sin tarjeta gráfica
-</p>
-
-<p align="center">
-  <a href="https://github.com/Nyxtard/NyxVoice/releases/latest"><img src="https://img.shields.io/badge/Descargar-NyxVoice-40dcff?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar NyxVoice"></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 y 11">
-  <img src="https://img.shields.io/badge/precio-gratis-2ea44f" alt="Gratis">
-  <img src="https://img.shields.io/badge/versi%C3%B3n-0.4.0-40dcff" alt="Versión 0.4.0">
-  <a href="https://ko-fi.com/nyxtard"><img src="https://img.shields.io/badge/Ko--fi-ap%C3%B3yame-FF5E5B?logo=ko-fi&logoColor=white" alt="Apóyame en Ko-fi"></a>
-</p>
-
-> **English:** NyxVoice is a free Windows app that removes background noise from your microphone in real time using AI (DeepFilterNet). It also cleans audio and video files (many at once, with whistle removal, static reduction, and clarity controls including AI high-frequency reconstruction), runs quietly in the system tray and has a global hotkey (Ctrl + Alt + N). Works with Discord, Zoom, Google Meet, OBS and more. Created by **Nyxtard** (Carlos Navío Salcedo).
+NyxVoice usa **DeepFilterNet**, un modelo de inteligencia artificial que separa
+tu voz del ruido (teclado, ventilador, tráfico, perros, eco de la habitación…),
+y funciona sin tarjeta gráfica NVIDIA.
 
 ---
 
-## 🎧 Escucha la diferencia
+## Descargar
 
-<p align="center">
-  
-  https://github.com/user-attachments/assets/e832b84b-fe4f-4af2-b778-f19f41755deb
+1. Ve a **[Releases](https://github.com/Nyxtard/NyxVoice/releases/latest)** y
+   descarga **`NyxVoice-Setup-<versión>.exe`**.
+2. Ejecútalo y sigue los pasos. Si ya tienes una versión anterior, se instala
+   encima (tus ajustes se conservan).
+3. Instala también **[VB-Audio Virtual Cable](https://vb-audio.com/Cable/)**
+   (gratis): es el «cable» que lleva tu voz ya filtrada a Discord, Zoom, Meet u
+   OBS. El instalador te ofrece abrir su página si no lo tienes.
 
-</p>
+**Requisitos:** Windows 10 u 11 de 64 bits.
 
-La misma grabación, antes y después de pasar por NyxVoice. En las pausas, el ruido de fondo baja de **−34 dB a −83 dB**: prácticamente desaparece, y la voz se mantiene natural.
-
-🔊 Archivos de ejemplo: [antes (con ruido)](demo/antes-con-ruido.wav) · [después (con NyxVoice)](demo/despues-con-nyxvoice.wav)
-
----
-
-## ✨ Qué hace
-
-**Supresión de ruido en vivo**
-- Quita en tiempo real ventiladores, teclado, mouse, aire acondicionado, tráfico, mascotas y otros ruidos de fondo.
-- **Un solo botón para activarlo**, con el estado a la vista («Filtro activo» / «Filtro apagado») y qué elegir en Discord, Zoom o Meet.
-- Intensidad ajustable: desde una limpieza suave hasta eliminar todo el ruido.
-- **Reducir estática** opcional, por si todavía se escucha estática después de la supresión de ruido: cinco niveles, de **Suave** a **Extremo**. Viene apagado y se puede ocultar desde **Ajustes → Supresión de ruido**.
-- **Monitor en vivo:** medidores de volumen y espectrogramas **Antes** (con ruido) y **Después** (filtrado por NyxVoice).
-- **Probar micrófono:** graba unos segundos y compara al instante **con filtro** y **sin filtro**; puedes guardar la grabación.
-- **Compresor de voz** opcional, para un volumen más parejo (se muestra desde **Ajustes → Supresión de ruido**).
-- **Compatibilidad con navegadores** (opcional): solo para un caso especial; se muestra desde **Ajustes → Supresión de ruido**. Ver [preguntas frecuentes](#-preguntas-frecuentes).
-- **El micrófono se enciende solo con el filtro activado.** Abrir NyxVoice o tenerlo junto al reloj no toca tus audífonos. Ver [preguntas frecuentes](#-preguntas-frecuentes).
-
-<p align="center">
-  <img src="assets/captura-app.png" alt="NyxVoice: supresión de ruido en vivo">
-</p>
-
-**Limpiar grabación** (audios, videos y grabaciones)
-- Limpia **audios**: MP3, WAV, M4A, AAC, FLAC, OGG y MKA.
-- Limpia **videos**: MP4, MOV, MKV, AVI, WEBM y M4V. Mantiene la imagen original y solo cambia el sonido.
-- Sin límite de duración: sirve para podcasts, clases o streams de horas.
-- **Varios archivos a la vez:** arrastra todos los que quieras y se arma una cola. Se limpian uno por uno mientras revisas los que ya están listos, y cada uno guarda sus propios ajustes.
-- **Guardar todos** de una vez: eliges el formato de los audios (WAV, MP3, FLAC o M4A, siempre en la mejor calidad) y la carpeta, y ves cuánto pesará cada archivo y el espacio libre del disco. El formato elegido es solo para los audios: los videos conservan la imagen tal cual y llevan sonido AAC.
-- Videos con varias pistas de audio: eliges cuál limpiar y qué guardar: el video, solo el audio o cada pista por separado.
-- **Compara** el original y el resultado con el video a la vista, y mira su **espectrograma** (opcional) para ver cuánto ruido se quitó.
-- **Ajusta el resultado al instante**, sin volver a procesar:
-  - **Voz:** sube o baja solo la voz, sin subir el ruido.
-  - **Fondo:** decide cuánto ambiente conservar, de casi nada al sonido original.
-  - **Compresor de voz:** iguala el volumen cuando hay partes más bajas y más fuertes, por ejemplo dos micrófonos distintos.
-- **Ajustes avanzados**, también al instante:
-  - **Quitar pitidos:** encuentra tonos fijos, como un zumbido eléctrico o un acople, y te avisa solo si se siguen oyendo después de limpiar. Elige **Preciso** (corta el tono exacto) o **Amplio** (para pitidos que suben y bajan).
-  - **Reducir estática:** cinco niveles, de **Suave** a **Extremo**, para el siseo áspero de una mala grabación o de un video de redes muy comprimido.
-  - **Claridad:** devuelve presencia a una voz que quedó apagada, por ejemplo después de una reducción de estática fuerte, sin subir el volumen. Dos modos:
-    - **Normal:** 13 niveles, al instante.
-    - **IA:** una inteligencia artificial (AP-BWE) **reconstruye los agudos** que la voz perdió por la compresión del video. Se reconstruye una vez por archivo, en tu PC, y después eliges la **Intensidad** y cuánto **Suavizar agudos**, al instante.
-- Graba directamente desde la app, una o varias grabaciones seguidas, escucha el antes y después, y guarda también tu grabación **sin filtro**.
-- Si cierras NyxVoice mientras limpia o guarda, te pregunta antes para que no pierdas nada.
-
-<p align="center">
-  <img src="assets/captura-limpiar-audio.png" alt="NyxVoice: Limpiar grabación, comparación original y sin ruido">
-</p>
-
-**Siempre a mano**
-- **Funciona en segundo plano:** al cerrar la ventana, NyxVoice sigue quitando el ruido junto al reloj. Para salir del todo: clic derecho en su ícono → **Salir**.
-- **Ícono de estado:** en su color con el filtro activo; en gris con una raya roja, apagado.
-- **Atajo Ctrl + Alt + N:** activa o desactiva el filtro desde cualquier programa, incluso en un juego. Muestra un aviso en pantalla y suena un tono corto.
-- **Iniciar con Windows** (opcional): se abre escondido junto al reloj, con el filtro ya activado.
-- **Aviso de versión nueva:** te avisa cuando hay una actualización.
-
-**Se adapta a tu pantalla**
-- Funciona en **media pantalla** de Windows 11, al lado de Discord o de un juego.
-- En pantallas chicas o con el escalado de Windows, usa un **modo compacto** automático.
-- **Tamaño de la interfaz** ajustable (80 % a 150 %), también con **Ctrl +** y **Ctrl -**.
-
-**Ajustes ordenados por categorías:** Apariencia (idioma y tamaño), Inicio y bandeja, Atajo de teclado, Supresión de ruido, Limpiar grabación, y Actualizaciones y ayuda (aviso de versión nueva y un registro de errores para cuando necesites ayuda).
-
-**Privado:** todo se procesa en tu PC. Tu voz nunca se sube a internet.
+> Windows puede mostrar un aviso de «editor desconocido» porque la app todavía
+> no está firmada digitalmente. Es normal en programas pequeños: pulsa
+> «Más información» → «Ejecutar de todas formas».
 
 ---
 
-## 📥 Descargar e instalar
+## Cómo usarlo en llamadas y streams
 
-1. Ve a [**Releases**](https://github.com/Nyxtard/NyxVoice/releases/latest) y descarga **`NyxVoice-Setup-0.4.0.exe`**.
-2. Ábrelo y sigue los pasos del instalador.
-3. Si Windows muestra **"Windows protegió tu PC"**, haz clic en **"Más información"** → **"Ejecutar de todas formas"**. Ver [preguntas frecuentes](#-preguntas-frecuentes).
+1. En NyxVoice elige tu **Micrófono (entrada)** y, como **Salida**,
+   `CABLE Input (VB-Audio Virtual Cable)`.
+2. Pulsa **Activar filtro** (o usa el atajo **Ctrl + Alt + N**).
+3. En Discord, Zoom, Meet u OBS, en la configuración de audio, elige como
+   micrófono `CABLE Output (VB-Audio Virtual Cable)`.
 
-**Requisitos:** Windows 10 u 11 de 64 bits. No necesita tarjeta gráfica.
-
-**Para actualizar:** instala la versión nueva encima; no hace falta desinstalar la anterior.
-
----
-
-## 🎮 Usarlo en Discord, Zoom, Meet, OBS…
-
-Para que otras apps escuchen tu voz ya limpia, NyxVoice usa un **cable de audio virtual** gratuito.
-
-1. Instala [**VB-Audio Virtual Cable**](https://vb-audio.com/Cable/) (gratis). El instalador de NyxVoice te ofrece abrir su página si no lo tienes.
-2. En NyxVoice:
-   - **Micrófono (entrada):** tu micrófono real.
-   - **Salida:** **CABLE Input (VB-Audio Virtual Cable)**.
-   - Pulsa **Activar**.
-3. En Discord, Zoom, Meet u OBS, elige como micrófono **CABLE Output (VB-Audio Virtual Cable)**.
-
-Listo: todos te escucharán sin ruido de fondo. La app también tiene una guía integrada: **"¿Cómo conectar con Zoom, Meet o Discord?"**.
-
-> 💡 En Discord, si usas NyxVoice, puedes desactivar su propia supresión de ruido (Krisp) para no filtrar dos veces.
+Mantén NyxVoice abierto (puede quedar en la bandeja, junto al reloj) y el filtro
+activado. Si en esas apps eliges tu micrófono real, los demás te escucharán sin
+filtro.
 
 ---
 
-## ❓ Preguntas frecuentes
+## Qué hace
 
-<details>
-<summary><b>¿Es gratis?</b></summary>
+### Supresión de ruido (en vivo)
+- Filtro de ruido en tiempo real con **intensidad ajustable** (0–100 dB).
+- **Monitor en vivo:** nivel y espectrograma de tu micrófono antes y después del filtro.
+- **Probar micrófono:** grábate y compara con y sin filtro.
+- **Avanzado** (opcional): reducir estática, compresor de voz y compatibilidad con navegadores.
+- **Atajo global Ctrl + Alt + N** con aviso en pantalla y sonido (se pueden apagar en Ajustes).
+- Sigue funcionando en la **bandeja del sistema** y puede **iniciar con Windows**.
+- El micrófono solo se abre con el filtro activo.
 
-Sí, NyxVoice es gratis. Si te sirve, puedes apoyarme en [Ko-fi](https://ko-fi.com/nyxtard) 💜
-</details>
+### Limpiar grabación (archivos)
+- Limpia **audios** (MP3, WAV, M4A, AAC, FLAC, OGG, MKA), el sonido de **videos**
+  (MP4, MOV, MKV, AVI, WEBM, con varias pistas de audio) y **grabaciones de tu voz**,
+  sin límite de duración.
+- **Cola:** suelta varios archivos y se limpian uno por uno; «Guardar todos» los guarda juntos.
+- **Ajusta el resultado** al instante, sin volver a procesar: Voz, Fondo (empieza en 0 %) y
+  Compresor; en «Más ajustes», Reducir estática y Claridad (con reconstrucción de agudos por IA).
+- **Quitar pitidos:** si detecta un pitido que se oye, te avisa y lo quitas con un clic.
+- **Quitar clics y chasquidos** de boca en los silencios (activado por defecto, en Ajustes).
+- Guarda en WAV, MP3, FLAC o M4A, o el video con el sonido limpio.
+  Por defecto en `Documentos\NyxVoice\Audios` y `Documentos\NyxVoice\Videos`.
 
-<details>
-<summary><b>¿Por qué Windows dice "Windows protegió tu PC"?</b></summary>
-
-Porque NyxVoice todavía no tiene una firma digital de pago (certificado de código). Es normal en apps nuevas e independientes. Haz clic en **"Más información"** → **"Ejecutar de todas formas"**. Descarga NyxVoice solo desde esta página oficial.
-</details>
-
-<details>
-<summary><b>¿Necesito una tarjeta gráfica NVIDIA o AMD?</b></summary>
-
-No. NyxVoice funciona con el procesador (CPU) de cualquier PC moderna.
-</details>
-
-<details>
-<summary><b>¿Quita el eco de la habitación?</b></summary>
-
-No. NyxVoice elimina el **ruido de fondo**, pero no el eco o reverberación de la habitación. Para evitar que tu micrófono capte el sonido de tus parlantes, usa audífonos.
-</details>
-
-<details>
-<summary><b>¿Por qué cambia el sonido de mis audífonos al activar el filtro?</b></summary>
-
-Muchos audífonos con micrófono, como los **Jabra**, cambian su sonido cuando una app enciende su micrófono: activan el «sidetone» (escucharte a ti mismo y al ambiente un poco por los audífonos) y lo que escuchas suena algo más fuerte. Pasa con cualquier app de llamadas, como Zoom o Discord.
-
-Por eso NyxVoice enciende el micrófono **solo mientras el filtro está activado**: con el filtro apagado, abrir la app no cambia nada. Si el sidetone te molesta, muchos audífonos permiten bajarlo o apagarlo desde su propia app (en Jabra, **Jabra Direct**).
-</details>
-
-<details>
-<summary><b>¿Para qué sirve "Compatibilidad con navegadores"?</b></summary>
-
-Es una opción **especial y oculta por defecto** (se muestra en **Ajustes → Supresión de ruido**). **Actívala solo si te pasa esto:** al hablar o grabar desde una **página web** (por ejemplo Google Meet en el navegador) mientras tu PC reproduce otro sonido (un video de YouTube, música…), se escucha un **chillido**.
-
-Pasa con algunos audífonos, como el **Jabra Evolve 10**: parte del sonido de los audífonos llega al micrófono, y el cancelador de eco del navegador confunde tu voz con eco. Esta opción mantiene tu voz a un volumen fuerte y constante para que el navegador la reconozca como voz.
-
-**Si no te pasa, no la uses.** Tampoco hace falta en apps de escritorio como Discord, Zoom u OBS.
-</details>
-
-<details>
-<summary><b>¿Mi voz se sube a internet?</b></summary>
-
-No. Todo se procesa en tu PC. Lo único que consulta la app en internet es el número de la última versión de NyxVoice en GitHub, para avisarte si hay una actualización; no envía ningún dato tuyo. Puedes desactivarlo en **Ajustes → Actualizaciones y ayuda**.
-</details>
-
-<details>
-<summary><b>¿Tengo que tener la ventana abierta?</b></summary>
-
-No. Al cerrar la ventana, NyxVoice sigue funcionando junto al reloj y quitando el ruido. Puedes activar o desactivar el filtro con **Ctrl + Alt + N** o con clic derecho en su ícono. Para salir del todo: clic derecho en el ícono → **Salir**.
-</details>
-
-<details>
-<summary><b>¿Cómo sé si el filtro está activo?</b></summary>
-
-Mira el ícono de NyxVoice junto al reloj: **en su color**, el filtro está activo; **en gris con una raya roja**, está apagado. Al usar el atajo también aparece un aviso abajo de la pantalla.
-</details>
-
-<details>
-<summary><b>¿Cómo lo desinstalo?</b></summary>
-
-Desde **Configuración de Windows → Aplicaciones → NyxVoice → Desinstalar**.
-</details>
+### Además
+- Interfaz en español e inglés, adaptable a ventanas pequeñas y con tamaño ajustable
+  (Ajustes o Ctrl + / Ctrl −).
+- Avisa si hay una versión nueva (solo consulta el número de la última versión en
+  GitHub; no envía datos).
 
 ---
 
-## 💜 Apoya el proyecto
+## Privacidad
 
-NyxVoice es gratis y lo hago en mi tiempo libre. Si te ayudó, puedes invitarme un café:
+Todo el procesamiento ocurre en tu PC. NyxVoice no sube tu voz, tus audios ni tus
+videos a ningún servidor. La única conexión es la consulta opcional de
+actualizaciones (se puede apagar en Ajustes).
 
-<p align="center">
-  <a href="https://ko-fi.com/nyxtard"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Apóyame en Ko-fi"></a>
-</p>
-
-Desde Perú también puedes apoyar con **Yape** o **transferencia BCP**: los datos están dentro de la app, en **Acerca de → Apoyar NyxVoice**.
-
----
-
-## 👤 Autor
-
-Creado por **Nyxtard** (**Carlos Navío Salcedo**).
-
-- GitHub: [@Nyxtard](https://github.com/Nyxtard)
-- Ko-fi: [ko-fi.com/nyxtard](https://ko-fi.com/nyxtard)
+- Ajustes: `%APPDATA%\noise-suppressor\config.json`
+- Registro de errores: `%LOCALAPPDATA%\NyxVoice\registro.txt`
 
 ---
 
-## 📄 Licencia y créditos
+## Compilar desde el código
 
-NyxVoice es gratuito, pero **no es de código abierto**: © 2026 Nyxtard (Carlos Navío Salcedo). Todos los derechos reservados. Consulta los [términos de uso](LICENCIA-NYXVOICE.txt).
+Necesitas [Rust](https://rustup.rs) y, en Windows, las herramientas de compilación de
+Visual Studio (C++).
 
-NyxVoice funciona gracias a estos proyectos de código abierto:
-- [**DeepFilterNet**](https://github.com/Rikorose/DeepFilterNet): el modelo de inteligencia artificial que elimina el ruido (licencias MIT / Apache 2.0).
-- [**AP-BWE**](https://github.com/yxlu-0102/AP-BWE) (Ye-Xin Lu y otros): la IA de «Claridad» → «IA», que reconstruye los agudos de la voz (licencia MIT).
-- [**FFmpeg**](https://ffmpeg.org) 8.1.3: para leer y guardar videos. Compilación LGPL v3 de [BtbN/FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds); [código fuente de esta versión](https://github.com/FFmpeg/FFmpeg/tree/n8.1.3).
-- Y otras librerías listadas en [LICENCIAS-DE-TERCEROS.txt](LICENCIAS-DE-TERCEROS.txt).
+```bash
+cargo build --release
+# El programa queda en target/release/NyxVoice.exe
+```
+
+- La primera compilación tarda varios minutos (DeepFilterNet usa `tract-onnx`).
+- DeepFilterNet va incluido en `vendor/DeepFilterNet/` (no está en crates.io).
+- FFmpeg 8.1 (compilación LGPL v3) está en `vendor/ffmpeg/`; al compilar, `build.rs`
+  lo copia junto al `.exe`. Para distribuir la app, las carpetas `ffmpeg` e `ia` deben
+  ir junto a `NyxVoice.exe` (el instalador ya las incluye).
+- Instalador: con [Inno Setup 6](https://jrsoftware.org/isinfo.php), ejecuta
+  `instalador\crear-instalador.bat` → `instalador\salida\NyxVoice-Setup-<versión>.exe`.
+
+El código usa librerías multiplataforma, pero por ahora NyxVoice solo se publica y
+prueba en Windows.
 
 ---
 
-<p align="center">
-  <sub>NyxVoice · supresor de ruido para micrófono · eliminar ruido de fondo · cancelación de ruido con IA · noise suppression · noise cancelling · Windows · Discord · Zoom · OBS · por Nyxtard</sub>
-</p>
+## Licencia y créditos
+
+**NyxVoice** © 2026 Nyxtard. Todos los derechos reservados. Puedes usarlo gratis,
+también para trabajo; no se permite venderlo ni redistribuirlo como propio. Lee
+[LICENCIA-NYXVOICE.txt](LICENCIA-NYXVOICE.txt).
+
+Incluye software de terceros, cada uno con su licencia
+([LICENCIAS-DE-TERCEROS.txt](LICENCIAS-DE-TERCEROS.txt)):
+
+- [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) — Hendrik Schröter (MIT / Apache 2.0)
+- [FFmpeg](https://ffmpeg.org) 8.1, compilación LGPL v3
+- Modelo AP-BWE para la reconstrucción de agudos (carpeta `ia`)
+
+VB-Audio Virtual Cable es un programa de [VB-Audio](https://vb-audio.com) y se
+descarga desde su página oficial; NyxVoice no lo incluye.
+
+---
+
+## Apoyar NyxVoice
+
+NyxVoice es gratis y sin anuncios. Si te sirve, puedes apoyarlo en
+**[Ko-fi](https://ko-fi.com/nyxtard)** ☕ — también desde la app, en «Acerca de».
