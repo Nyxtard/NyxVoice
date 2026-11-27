@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.png" width="120" alt="Icono de NyxVoice">
+  <img src="assets/app_icon.png" width="120" alt="Icono de NyxVoice">
 </p>
 
 <h1 align="center">NyxVoice</h1>
